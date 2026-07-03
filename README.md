@@ -14,7 +14,7 @@ flowchart LR
   subgraph app [Aplikacja Node.js]
     Cron[node-cron co 5 min]
     Sync[syncService]
-    IdoSellClient[idosell/]
+    IdoSellClient[idosell]
     API[Express REST]
   end
 
